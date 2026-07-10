@@ -1,0 +1,11 @@
+{
+  "name": "Pac-Man — BodhiProtocol",
+  "short_name": "Pac-Man",
+  "description": "Classic Pac-Man. Eat dots, dodge ghosts, grab power pellets.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
